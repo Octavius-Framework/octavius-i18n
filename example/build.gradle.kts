@@ -16,13 +16,13 @@ dependencies {
 octaviusI18n {
     generators {
         create("main") {
-            targetPackage = "org.example.i18n"
+            targetPackage = "com.example.i18n"
             objectName = "Tr"
         }
-        create("feature") {
-            sourceProject = project(":feature")
-            targetPackage = "org.example.feature.i18n"
-            objectName = "FeatureTr"
+        create("camp") {
+            sourceProject = project(":camp")
+            targetPackage = "com.example.camp.i18n"
+            objectName = "CampTr"
         }
     }
 }

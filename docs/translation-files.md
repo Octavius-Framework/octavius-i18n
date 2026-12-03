@@ -131,7 +131,7 @@ Tr.Legion.greeting("IX", "Marcus")                   // the same
   [choice](choices.md) chooses by come before the rest.
 - A name starts with a letter, followed by letters, digits and `_`. Anything else in braces is text, such as
   `{ name }` or `{_x}`, except a number, `{0}`, and a name with anything after a comma but `number`, such as
-  `{price, numbr}`: both stop the build.
+  `{amount, numbr}`: both stop the build.
 - A placeholder cannot be escaped, so a translation cannot show a literal `{name}`.
 - An argument is inserted as it is. An argument that itself contains `{legion}` is not expanded.
 

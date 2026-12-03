@@ -1,4 +1,4 @@
 rootProject.name = "example"
 
-include("feature")
+include("camp")
 includeBuild("..")

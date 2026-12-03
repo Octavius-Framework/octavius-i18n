@@ -1,26 +1,33 @@
 {
-  "hello": "Hello",
-  "welcome": "Welcome {name}",
-  "users": {
-    "active": "Active users",
-    "count": {
-      "$plural": "count",
-      "=0": "No users",
-      "one": "{count} user",
-      "other": "{count} users"
+  "hail": "Hail, Caesar",
+  "year": "Year {year} from the founding of the City",
+  "legion": {
+    "orders": {
+      "march": "March!"
     },
-    "purchased": {
+    "cohort": {
       "$plural": "count",
-      "one": "{name} bought {count} item",
-      "other": "{name} bought {count} items"
+      "=0": "No cohorts",
+      "one": "{count} cohort",
+      "other": "{count} cohorts"
     },
-    "joined": "{name} joined",
+    "received": {
+      "$plural": "count",
+      "one": "{name} received {count} denarius",
+      "other": "{name} received {count} denarii"
+    },
+    "pay": "Pay in denarii: {amount, number}"
+  },
+  "rome": {
+    "arrived": "{name} arrived in Rome",
     "invited": {
       "$plural": "count",
       "=0": "{name} invited nobody",
-      "one": "{name} invited {count} friend",
-      "other": "{name} invited {count} friends"
-    },
+      "one": "{name} invited {count} senator",
+      "other": "{name} invited {count} senators"
+    }
+  },
+  "circus": {
     "finished": {
       "$ordinal": "place",
       "one": "{name} finished {place}st",
@@ -28,19 +35,5 @@
       "few": "{name} finished {place}rd",
       "other": "{name} finished {place}th"
     }
-  },
-  "composition": {
-    "bought": {
-      "$plural": "count",
-      "one": "{count} man bought {what}",
-      "other": "{count} men bought {what}"
-    },
-    "apples": {
-      "$plural": "count",
-      "one": "1 apple",
-      "other": "{count} apples"
-    },
-    "sentence": "{who} bought {what}"
-  },
-  "pay": "Total: {price, number}"
+  }
 }

@@ -1,64 +1,53 @@
 {
-  "hello": "Cześć",
-  "welcome": "Witaj {name}",
-  "users": {
-    "active": "Aktywni użytkownicy",
-    "count": {
-      "$plural": "count",
-      "one": "{count} użytkownik",
-      "few": "{count} użytkowników",
-      "many": "{count} użytkowników",
-      "other": "{count} użytkowników"
+  "hail": "Witaj, Cezarze",
+  "year": "Rok {year} od założenia Miasta",
+  "legion": {
+    "orders": {
+      "march": "Marsz!"
     },
-    "purchased": {
+    "cohort": {
       "$plural": "count",
-      "one": "{name} kupił {count} przedmiot",
-      "few": "{name} kupił {count} przedmioty",
-      "many": "{name} kupił {count} przedmiotów",
-      "other": "{name} kupił {count} przedmiotów"
+      "one": "{count} kohorta",
+      "few": "{count} kohorty",
+      "many": "{count} kohort",
+      "other": "{count} kohorty"
     },
-    "joined": {
+    "received": {
+      "$plural": "count",
+      "one": "{name} otrzymał {count} denar",
+      "few": "{name} otrzymał {count} denary",
+      "many": "{name} otrzymał {count} denarów",
+      "other": "{name} otrzymał {count} denara"
+    },
+    "pay": "Żołd w denarach: {amount, number}"
+  },
+  "rome": {
+    "arrived": {
       "$select": "gender",
-      "female": "{name} dołączyła",
-      "other": "{name} dołączył"
+      "female": "{name} przybyła do Rzymu",
+      "other": "{name} przybył do Rzymu"
     },
     "invited": {
       "$select": "gender",
       "female": {
         "$plural": "count",
         "=0": "{name} nikogo nie zaprosiła",
-        "one": "{name} zaprosiła {count} znajomego",
-        "few": "{name} zaprosiła {count} znajomych",
-        "many": "{name} zaprosiła {count} znajomych",
-        "other": "{name} zaprosiła {count} znajomego"
+        "one": "{name} zaprosiła {count} senatora",
+        "few": "{name} zaprosiła {count} senatorów",
+        "many": "{name} zaprosiła {count} senatorów",
+        "other": "{name} zaprosiła {count} senatora"
       },
       "other": {
         "$plural": "count",
         "=0": "{name} nikogo nie zaprosił",
-        "one": "{name} zaprosił {count} znajomego",
-        "few": "{name} zaprosił {count} znajomych",
-        "many": "{name} zaprosił {count} znajomych",
-        "other": "{name} zaprosił {count} znajomego"
+        "one": "{name} zaprosił {count} senatora",
+        "few": "{name} zaprosił {count} senatorów",
+        "many": "{name} zaprosił {count} senatorów",
+        "other": "{name} zaprosił {count} senatora"
       }
-    },
+    }
+  },
+  "circus": {
     "finished": "{name} zajął {place}. miejsce"
-  },
-  "composition": {
-    "bought": {
-      "$plural": "count",
-      "one": "{count} mężczyzna kupił {what}",
-      "few": "{count} mężczyzn kupiło {what}",
-      "many": "{count} mężczyzn kupiło {what}",
-      "other": "{count} mężczyzny kupiło {what}"
-    },
-    "apples": {
-      "$plural": "count",
-      "one": "1 jabłko",
-      "few": "{count} jabłka",
-      "many": "{count} jabłek",
-      "other": "{count} jabłek"
-    },
-    "sentence": "{who} kupił {what}"
-  },
-  "pay": "Do zapłaty: {price, number} zł"
+  }
 }

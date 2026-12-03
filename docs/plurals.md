@@ -91,15 +91,15 @@ CLDR 49 has them.
 Polish groups only from five digits on, with a no-break space. The digits are the ones Kotlin prints, neither
 rounded nor padded: `1.0` stays `1,0`.
 
-**Besides a count, only an argument marked as a number is formatted.** `{price, number}` makes `price` a
+**Besides a count, only an argument marked as a number is formatted.** `{amount, number}` makes `amount` a
 `Number`, written the way counts are, in every language:
 
 ```json
-"pay": "Do zapłaty: {price, number} zł"
+"pay": "Żołd w denarach: {amount, number}"
 ```
 
 ```kotlin
-Tr.Legion.pay(12500.5)   // "Do zapłaty: 12 500,5 zł"
+Tr.Legion.pay(12500.5)   // "Żołd w denarach: 12 500,5"
 ```
 
 Every other argument is inserted as it prints, so `{year}` stays `2026` rather than `2,026`: a number is not always

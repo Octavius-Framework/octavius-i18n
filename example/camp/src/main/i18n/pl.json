@@ -1,0 +1,22 @@
+{
+  "legion": {
+    "camp": {
+      "fortified": "Obóz umocniony",
+      "built": {
+        "$plural": "count",
+        "one": "{count} legionista zbudował {what}",
+        "few": "{count} legionistów zbudowało {what}",
+        "many": "{count} legionistów zbudowało {what}",
+        "other": "{count} legionisty zbudowało {what}"
+      },
+      "towers": {
+        "$plural": "count",
+        "one": "1 wieżę",
+        "few": "{count} wieże",
+        "many": "{count} wież",
+        "other": "{count} wieży"
+      },
+      "inscription": "{who} zbudował {what}"
+    }
+  }
+}

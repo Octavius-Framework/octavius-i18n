@@ -1,0 +1,18 @@
+{
+  "legion": {
+    "camp": {
+      "fortified": "The camp is fortified",
+      "built": {
+        "$plural": "count",
+        "one": "{count} legionary built {what}",
+        "other": "{count} legionaries built {what}"
+      },
+      "towers": {
+        "$plural": "count",
+        "one": "1 tower",
+        "other": "{count} towers"
+      },
+      "inscription": "{who} built {what}"
+    }
+  }
+}
